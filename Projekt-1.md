@@ -1,1 +1,2 @@
-![](https://www.youtube.com/watch?v=4i9u_hucAUs)
+![](https://cdn.discordapp.com/attachments/432804422410567680/489024375954079745/HAST_PA_ANG.jpg)
+Här är ett photoshop projekt som vi gjorde i tekniken årskurs 1. Det gick ut på att vi skulle lära oss grunderna i photoshop genom att klippa ut hästar och sätta dom på en äng. Jag valde detta projekt för att det visar att man kan grunderna i photoshop och hur man kan använda photoshop för att skapa något. Många jobb kräver att man behöver kunna programet photoshop så då vill jag visa att jag kan det.
